@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fovea — Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f7f6;
+    --surface: #ffffff;
+    --ink: #14241f;
+    --ink-soft: #4a5e5a;
+    --accent: #14432f;
+    --accent-dark: #0e3322;
+    --accent-soft: #e6efea;
+    --border: #dce6e3;
+    --shadow: 0 1px 3px rgba(20,36,31,0.06), 0 12px 40px rgba(20,36,31,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Spline Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header {
+    width: 100%;
+    background: var(--accent);
+    margin-bottom: 48px;
+  }
+  .hero {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 24px 76px;
+    text-align: center;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.82);
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.26);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 22px;
+    opacity: 0;
+    animation: riseIn .7s cubic-bezier(.2,.7,.2,1) .05s forwards;
+  }
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 3rem;
+    letter-spacing: -0.5px;
+    color: #fff;
+    opacity: 0;
+    animation: riseIn .8s cubic-bezier(.2,.7,.2,1) .18s forwards;
+  }
+  .tagline {
+    color: rgba(255,255,255,0.9);
+    font-size: 1.12rem;
+    margin-top: 16px;
+    max-width: 480px;
+    margin-left: auto; margin-right: auto;
+    opacity: 0;
+    animation: riseIn .8s cubic-bezier(.2,.7,.2,1) .32s forwards;
+  }
+  @keyframes riseIn {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-eyebrow, h1, .tagline { animation: none; opacity: 1; }
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+  }
+  .card h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+  .card p.lead { color: var(--ink-soft); margin-bottom: 24px; }
+  .contact-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 12px;
+    transition: transform .15s ease, box-shadow .15s ease;
+    box-shadow: 0 6px 18px rgba(31,122,107,0.25);
+  }
+  .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(31,122,107,0.32); }
+  .response-note { font-size: .92rem; color: var(--ink-soft); margin-top: 16px; }
+  details {
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+  }
+  details:last-child { border-bottom: none; }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 16px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary .plus {
+    flex-shrink: 0;
+    width: 22px; height: 22px;
+    position: relative;
+    transition: transform .25s ease;
+  }
+  summary .plus::before, summary .plus::after {
+    content: ''; position: absolute; background: var(--accent);
+    top: 50%; left: 50%; transform: translate(-50%,-50%);
+  }
+  summary .plus::before { width: 14px; height: 2px; }
+  summary .plus::after { width: 2px; height: 14px; transition: transform .25s ease; }
+  details[open] summary .plus::after { transform: translate(-50%,-50%) rotate(90deg); opacity: 0; }
+  details[open] summary .plus { transform: rotate(180deg); }
+  details p { color: var(--ink-soft); margin-top: 12px; padding-right: 38px; }
+  .medical-note {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 20px 24px;
+    font-size: .94rem;
+    color: #155a4f;
+    margin-bottom: 28px;
+  }
+  .medical-note strong { color: #0d3f37; }
+  footer {
+    text-align: center;
+    padding: 16px 0 64px;
+    color: var(--ink-soft);
+    font-size: .9rem;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 540px) {
+    .hero { padding: 48px 28px 44px; border-radius: 22px; }
+    h1 { font-size: 2.2rem; }
+    .tagline { font-size: 1rem; }
+    .card { padding: 26px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <span class="hero-eyebrow">Glaucoma management</span>
+    <h1>Fovea Support</h1>
+    <p class="tagline">Help with your glaucoma management app — medication guidance, tracking, and your Doctor's Report.</p>
+  </div>
+</header>
+<div class="wrap">
+
+  <div class="card">
+    <h2>Get in touch</h2>
+    <p class="lead">Questions, bug reports, or feedback? We read every message and are glad to help.</p>
+    <a class="contact-btn" href="mailto:support.fovea@gmail.com?subject=Fovea%20Support">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+      Email Support
+    </a>
+    <p class="response-note">We typically respond within 1–2 business days.</p>
+  </div>
+
+  <div class="medical-note">
+    <strong>Important:</strong> Fovea is a personal tracking and education tool. It does not provide medical diagnosis or treatment. Always follow your eye care professional's instructions, and seek urgent care for sudden vision changes, severe eye pain, or other emergency symptoms.
+  </div>
+
+  <div class="card">
+    <h2>Frequently asked questions</h2>
+    <p class="lead">Quick answers to the most common questions about Fovea.</p>
+
+    <details open>
+      <summary>Where is my data stored? Is it private?<span class="plus"></span></summary>
+      <p>All of your data stays on your device. Fovea requires no account and connects to no server — your medications, logs, and reports are stored exclusively on your iPhone using Apple's SwiftData framework, and are never shared or transmitted. See our <a href="privacy.html" style="color:var(--accent)">Privacy Policy</a> for details.</p>
+    </details>
+
+    <details>
+      <summary>How do I add my glaucoma medications?<span class="plus"></span></summary>
+      <p>Go to your medication list and add each drop with its name, target eye, dose times, wait times, and cap color. You can drag and drop to set the correct sequence for medications taken in order, and Fovea will flag any doses scheduled less than three hours apart.</p>
+    </details>
+
+    <details>
+      <summary>What is the punctal occlusion timer?<span class="plus"></span></summary>
+      <p>After each drop, Fovea runs a clinically recommended 60-second pause (punctal occlusion) to help maximize absorption. For sequential drops, configurable wait-time countdowns help ensure each drop is spaced correctly so they don't wash one another out. These timings support, but never replace, your doctor's instructions.</p>
+    </details>
+
+    <details>
+      <summary>How do I generate the Doctor's Report?<span class="plus"></span></summary>
+      <p>Open the Insights section and generate your Doctor's Report. It compiles your adherence rate, punctuality score, symptom frequency, skipped-dose summaries, and lifestyle averages into a structured format you can review and discuss with your ophthalmologist or optometrist at your next appointment.</p>
+    </details>
+
+    <details>
+      <summary>What can I track in Fovea?<span class="plus"></span></summary>
+      <p>You can log symptoms such as redness, blurriness, soreness, and headache after each dose, plus stress and sleep scores and free-text notes. Your monthly calendar shows adherence, symptoms, and missed doses at a glance, with full drill-down into every dose by time block.</p>
+    </details>
+
+    <details>
+      <summary>Does Fovea work without an internet connection?<span class="plus"></span></summary>
+      <p>Yes. Because everything runs and is stored on your device, Fovea works fully offline. No account or sign-in is required.</p>
+    </details>
+
+    <details>
+      <summary>The built-in assistant — can it give medical advice?<span class="plus"></span></summary>
+      <p>The assistant answers general questions about glaucoma and proper eye drop technique, and clearly flags urgent symptoms for safety. It is educational only and is not a substitute for professional medical advice. For anything specific to your condition, please contact your eye care professional.</p>
+    </details>
+
+    <details>
+      <summary>I lost my data / got a new phone. Can I recover it?<span class="plus"></span></summary>
+      <p>Because Fovea stores data only on your device for privacy, your information is included in your device backups (such as iCloud or encrypted local backups). Restoring your iPhone from a backup will restore your Fovea data. If you set up a new phone without a backup, previous data cannot be recovered. We recommend keeping device backups enabled.</p>
+    </details>
+  </div>
+
+  <footer>
+    Fovea &middot; <a href="privacy.html">Privacy Policy</a><br>
+    &copy; <span id="yr"></span> Fovea. All rights reserved.
+  </footer>
+</div>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
