@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fovea — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f7f6;
+    --surface: #ffffff;
+    --ink: #1a2e2a;
+    --ink-soft: #4a5e5a;
+    --accent: #1f7a6b;
+    --accent-soft: #e3f0ed;
+    --border: #dce6e3;
+    --shadow: 0 1px 3px rgba(26,46,42,0.06), 0 12px 40px rgba(26,46,42,0.06);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Spline Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(circle at 18% -10%, rgba(31,122,107,0.08), transparent 42%);
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 64px 0 32px; }
+  .back {
+    color: var(--accent); text-decoration: none; font-weight: 500;
+    font-size: .95rem; display: inline-flex; align-items: center; gap: 6px;
+    margin-bottom: 28px;
+  }
+  .back:hover { text-decoration: underline; }
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 2.4rem;
+    letter-spacing: -0.5px;
+  }
+  .updated { color: var(--ink-soft); font-size: .95rem; margin-top: 10px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: var(--shadow);
+    margin-bottom: 48px;
+  }
+  .highlight {
+    background: var(--accent-soft);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 32px;
+    color: #155a4f;
+    font-size: 1.02rem;
+  }
+  .highlight strong { color: #0d3f37; }
+  h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.4rem;
+    margin: 32px 0 10px;
+  }
+  h2:first-of-type { margin-top: 0; }
+  p { color: var(--ink-soft); margin-bottom: 14px; }
+  p strong { color: var(--ink); }
+  a { color: var(--accent); }
+  footer {
+    text-align: center; padding: 0 0 64px;
+    color: var(--ink-soft); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="index.html">&larr; Back to Support</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: <span id="date"></span></p>
+  </header>
+
+  <div class="card">
+    <div class="highlight">
+      <strong>The short version:</strong> Fovea collects nothing. It has no account, no servers, and no tracking. All of your information stays on your device and is never transmitted to us or anyone else.
+    </div>
+
+    <h2>Our approach to privacy</h2>
+    <p>Fovea is built with privacy by design. It is a glaucoma management app that helps you administer medication correctly, track adherence and symptoms, learn about your condition, and prepare for appointments. To do this, Fovea works entirely on your device.</p>
+
+    <h2>Information we collect</h2>
+    <p>We do not collect, store, or have access to any personal information. Fovea does not require you to create an account or sign in. We do not operate any server that receives your data.</p>
+
+    <h2>Information you store in the app</h2>
+    <p>The information you enter — including your medications, dose schedules, adherence records, symptom and lifestyle logs, notes, and generated reports — is stored <strong>exclusively on your device</strong> using Apple's SwiftData framework. This data never leaves your device through Fovea and is never shared or transmitted to us or any third party.</p>
+
+    <h2>Device backups</h2>
+    <p>Because your data lives on your device, it may be included in your own device backups (such as iCloud Backup or an encrypted local backup). Those backups are controlled entirely by you through Apple's services and settings, under Apple's terms and privacy policy — not by Fovea. We have no access to them.</p>
+
+    <h2>Third-party services and tracking</h2>
+    <p>Fovea contains no advertising, no analytics, and no third-party trackers. We do not use cookies or any similar technologies. The app's educational resources directory may link to external websites (such as booklets, videos, helplines, and support organizations); once you follow such a link, the privacy practices of that external site apply, and we encourage you to review their policies.</p>
+
+    <h2>Children's privacy</h2>
+    <p>Fovea does not collect personal information from anyone, including children. Because no data is transmitted or collected by us, there is no information for us to knowingly receive or retain.</p>
+
+    <h2>Medical disclaimer</h2>
+    <p>Fovea is a personal tracking and education tool and does not provide medical diagnosis or treatment. Always follow the instructions of your eye care professional, and seek urgent medical care for sudden vision changes, severe eye pain, or other emergency symptoms.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we update this privacy policy, we will revise the date at the top of this page. Because Fovea's design is to collect no data, we expect any changes to be minimal.</p>
+
+    <h2>Contact us</h2>
+    <p>If you have any questions about this privacy policy, contact us at <a href="mailto:support.fovea@gmail.com?subject=Fovea%20Privacy">support.fovea@gmail.com</a>.</p>
+  </div>
+
+  <footer>&copy; <span id="yr"></span> Fovea. All rights reserved.</footer>
+</div>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'});
+</script>
+</body>
+</html>
